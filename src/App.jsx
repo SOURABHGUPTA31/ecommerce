@@ -5,7 +5,7 @@ import Home from "./pages/Home";
 import Cart from "./pages/Cart";
 import Account from "./pages/Account";
 import Checkout from "./pages/Checkout";
-import Success from "./pages/success";
+import Success from "./pages/Success";
 
 
 function App() {
